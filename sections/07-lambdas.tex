@@ -1,6 +1,7 @@
 \section{Lambdas \& comparators}
 \begin{lstlisting}
 Runnable r = () -> { ... };                // no arg
+onSolution.accept(x, y);    // call a BiConsumer (Consumer: 1 arg)
 dom.forEach(v -> { ... });                 // one arg
 Comparator<Node> c = (a, b) -> Double.compare(a.cost, b.cost);
 Comparator.comparingDouble(Node::lowerBound); // method ref
